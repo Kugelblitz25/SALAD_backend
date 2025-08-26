@@ -1,0 +1,7 @@
+[project]
+name = "salad-backend"
+version = "0.1.0"
+description = "Exploring the effect of different backends on the performance on SALAD in VPR task."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
